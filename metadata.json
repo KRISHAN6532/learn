@@ -1,0 +1,8 @@
+
+{
+  "name": "Grammar Guru: Mastering Sentences",
+  "description": "A comprehensive English grammar learning app for Indian learners, teaching sentence structures from zero to advanced levels using interactive lessons and Gemini-powered tutoring.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
